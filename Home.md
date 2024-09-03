@@ -13,7 +13,7 @@ Before we start, I assume, you are familiar with Mix&Match competition, so I wil
 There are several user roles, who interact with application:
 1. Hosts - most busy users, they organise competition and interact with admin panel of the application.
 2. Judges - interact with forms for judging, based on judge roles set up by hosts.
-3. Competitors - interact with registration and current information pages.
+3. Competitors - interact with competition registration and current information pages.
 
 ## Site authorisation and permissions for each of the roles
 Hosts should be registered users with permissions to create competitions. 
