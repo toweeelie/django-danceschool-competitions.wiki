@@ -1,5 +1,4 @@
-# Welcome to the django-danceschool-competitions wiki!
-
+Welcome to the django-danceschool-competitions wiki!
 This project helps to simplify organisation of dance competitions. It takes care about following things:
 1. Competition registration and checkin
 2. Judging and calculating results
