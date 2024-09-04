@@ -7,6 +7,7 @@ This project helps to simplify organisation of dance competitions. It takes care
 Currently it supports standard Mix&Match swing dance competition, but I'm going to add other formats like Strictly, Invitational, etc.
 
 Here is an instruction for users, who want to try it. Please visit working example here https://scoring.pp.ua.
+Information from this wiki is also available in video format here (in ukrainian language): https://drive.google.com/file/d/1eGO8OcvNKOmmKAgNylnhrnh3JHMgvb2v 
 Before we start, I assume, you are familiar with Mix&Match competition, so I will not describe these details here.
 
 ## Competition Roles
